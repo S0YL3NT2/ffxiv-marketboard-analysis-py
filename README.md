@@ -1,0 +1,1 @@
+# ffxiv-marketboard-analysis-py
